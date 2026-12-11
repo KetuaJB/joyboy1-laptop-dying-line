@@ -6,6 +6,10 @@
 
 A dying laptop's last words: a petty deathbed confession about the mouse.
 
+## About this entry
+
+The field is full of 47 tabs, chargers, and deleted histories — so this laptop spends its last words on something nobody else picked: the mouse. A deathbed line should be petty, immediate, and unmistakably a laptop talking, and "Tell the mouse I never liked it anyway" is all three in 39 characters. No setup, no charger, no unsaved work — just a grudge, delivered with its last percent.
+
 ## Run it
 
 ```sh
